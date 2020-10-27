@@ -4,3 +4,4 @@ An App Created by:
 [Dez Adkins](https://github.com/dezadkins),
 [Miguel Munoz](https://github.com/memg92),
 and [Sam Stark](https://github.com/sjstark)
+***
