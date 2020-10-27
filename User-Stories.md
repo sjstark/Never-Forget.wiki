@@ -7,5 +7,6 @@ As a **blank**, I want to **blank**, so that I can **blank**.
 
 ### Acceptance Criteria
 1. Given this
-  1. This happens
-  2. And this happens
+* This happens
+* And this happens
+2. Given this one 
