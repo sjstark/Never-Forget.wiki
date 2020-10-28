@@ -2,6 +2,22 @@
 |----------|
 | [Splashpage](#Splashpage) |
 | [Login](#Login) |
+| [Signup](#Signup) |
+| [Demo User](#Demo-User) |
+| [Logout](#Logout) |
+| [See All Tasks](#See-All-Tasks) |
+| [Task Summary](#Task-Summary) |
+| [Create Task](#Create-Task) |
+| [Edit A Task](#Edit-A-Task) |
+| [Delete A Task](#Delete-A-Task) |
+| [Mark Task As Complete](#Mark-Task-As-Complete) |
+| [Lists](#Lists) |
+| [Lists Summary](#Lists-Summary) |
+| [Tags](#Tags) |
+| [Completed vs Incomplete](#Completed-vs-Incomplete) |
+| [Search](#Search) |
+| [Notifications](#Notifications) |
+
 
 ## Splashpage
 
