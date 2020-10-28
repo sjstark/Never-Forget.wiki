@@ -1,6 +1,7 @@
 | Features |
 |----------|
 | [Splashpage](#Splashpage) |
+| [Login](#Login) |
 
 ## Splashpage
 
