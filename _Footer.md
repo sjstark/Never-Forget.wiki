@@ -1,7 +1,7 @@
 ***
 An App Created by:
 <br>
-![](https://avatars2.githubusercontent.com/u/49536689?s=400&u=c23db3acd3be3a8662c4b63388d8454c7ff62831&v=4 | width=100)[Brandon Perry](https://github.com/Brandon-Perry)
+<img src="https://avatars2.githubusercontent.com/u/49536689?s=400&u=c23db3acd3be3a8662c4b63388d8454c7ff62831&v=4" width="50"> [Brandon Perry](https://github.com/Brandon-Perry)
 <br>
 [Dez Adkins](https://github.com/dezadkins)
 <br>
