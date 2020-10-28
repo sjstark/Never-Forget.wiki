@@ -5,7 +5,7 @@
 | [Signup](#Signup) |
 | [Demo User](#Demo-User) |
 | [Logout](#Logout) |
-| [See All Tasks](#See-All-Tasks-(for-user)) |
+| [See All Tasks](#See-All-Tasks) |
 | [Task Summary](#Task-Summary) |
 | [Create Task](#Create-Task) |
 | [Edit A Task](#Edit-A-Task) |
@@ -89,7 +89,7 @@ As a **logging out user**, I want to **logged out confirmation page**, so that I
    * And this happens
 2. Given this one 
 
-## See All Tasks (for user)
+## See All Tasks
 
 As a **logged in user**, I want to **see all of my tasks with dates and relevant information**, so that I can **prioritize my task list**.
 
