@@ -6,7 +6,7 @@ Schema for PostgreSQL using Sequelize ORM
 |-|-|-|
 |`id`|integer|not null, primary key|
 |`username`|string|not null, indexed, unique|
-|`email`|string|not null, index, unique|
+|`email`|string|not null, indexed, unique|
 |`hashedPassword`|string|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
@@ -17,3 +17,96 @@ Schema for PostgreSQL using Sequelize ORM
   * Through `Tasks.createdBy`
   * Through `Tasks.assignedTo`
 * Sequelize `hasMany` `Notes` association
+
+## `Tasks`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`createdBy`|integer|not null, indexed|
+|`title`|string|not null|
+|`isComplete`|boolean|not null, indexed, default false|
+|`listId`|integer|not null, indexed, default 1|
+|`dueDate`|datetime|default null|
+|`startDate`|datetime|default null|
+|`repeats`|integer|default null|
+|`estimate`|datetime|default null|
+|`assignedTo`|integer|default null|
+|`locationId`|integer|default null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+* index on `createdBy`
+* index on `isComplete`
+* index on `listId`
+* Sequelize `belongsTo` `Users` association
+  * Through `Tasks.createBy`
+  * Through `Tasks.assignedTo`
+* Sequelize `hasMany` `Notes` association
+* Sequelize `hasMany` `Tags` association
+  * Through `TagsForTasks.taskId`
+* Sequelize `belongsTo` `Lists` association
+* Sequelize `belongsTo` `Locations` association
+
+## `Notes`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`description`|string|not null|
+|`taskId`|integer|not null|
+|`createdBy`|integer|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+* Sequelize `belongsTo` `Tasks` association
+* Sequelize `belongsTo` `Users` association
+
+
+## `TagsForTasks`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`taskId`|integer|not null|
+|`tagId`|integer|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+* Sequelize `belongsTo` `Tasks` association
+* Sequelize `belongsTo` `Tags` association
+
+## `Tags`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`tagName`|string|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+* Sequelize `hasMany` `Tasks` association
+  * Through `TagsForTasks.tagId`
+
+## `Lists`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`title`|string|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+* Sequelize `hasMany` `Tasks` association
+
+## `Locations`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`name`|string|not null, unique|
+|`address`|string|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+* Sequelize `hasMany` `Tasks` association
