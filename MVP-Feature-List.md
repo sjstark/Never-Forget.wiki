@@ -17,20 +17,15 @@ Minimum Viable Product Feature List
 * Logged in users can edit existing tasks
 * Logged in users can delete from their existing tasks
 * Logged in users can mark their tasks as complete or incomplete
-* Tasks may be assigned with the following properties:
+* Tasks may be assigned with the following properties (at minimum):
   * Due Date
-  * Start Date
-  * Priority
-  * List or tag* (feature to be implemented)
-  * Repeat
-  * Location
+  * List
   * Estimate
-  * Assigned to
 
 ## 4. Lists
 
 * Logged in users can create lists (eg. 'Personal' or 'Work' lists)
-* Logged in users can assign tasks for cetain lists
+* Logged in users can assign tasks for certain lists
 * Logged in users can view all tasks that have been marked for a list
 * Logged in users can edit or remove list names
 
