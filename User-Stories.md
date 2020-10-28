@@ -1,3 +1,7 @@
+| Features |
+|----------|
+| [Splashpage](#Splashpage) |
+
 ## Splashpage
 
 As a **user that first comes to the website**, I want to **land on a home page with relevant links**, so that I can **easily find where to go next**.
