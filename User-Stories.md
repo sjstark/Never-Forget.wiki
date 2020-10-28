@@ -84,9 +84,11 @@ As a **logged in user**, I want to **be able to tag and sort my tasks by a tag n
 
 ## Search
 
+As a **logged in user**, I want to **be able to search my existing tasks**, so that I can **find tasks based on keywords or phrases**.
 
 ## Notifications
 
+As a **logged in user**, I want to **be notified when an upcoming task due date is near**, so that I can **be sure that I don't miss or forget a task**.
 
 
 
