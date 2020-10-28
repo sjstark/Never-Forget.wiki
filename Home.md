@@ -1,4 +1,4 @@
-Never Forgets, a [Remember the Milk](https://www.rememberthemilk.com/) clone, is a organization app designed to sort and organize your to-do tasks.
+Never Forget, a [Remember the Milk](https://www.rememberthemilk.com/) clone, is a organization app designed to sort and organize your to-do tasks.
 
 ## [Feature List](./MVP-Feature-List)
 List of features needed for the minimum viable product (MVP).
