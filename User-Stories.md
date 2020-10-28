@@ -5,7 +5,7 @@
 | [Signup](#Signup) |
 | [Demo User](#Demo-User) |
 | [Logout](#Logout) |
-| [See All Tasks](#See-All-Tasks-(for-user) |
+| [See All Tasks](#See-All-Tasks-(for-user)) |
 | [Task Summary](#Task-Summary) |
 | [Create Task](#Create-Task) |
 | [Edit A Task](#Edit-A-Task) |
