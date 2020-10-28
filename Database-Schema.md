@@ -1,4 +1,5 @@
 Schema for PostgreSQL using Sequelize ORM
+<br>
 [Base dbdiagram.io Schema](https://dbdiagram.io/d/5f9754c53a78976d7b794266)
 
 ## `Users`
