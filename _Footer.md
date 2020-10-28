@@ -9,8 +9,3 @@ An App Created by:
 <br>
 [Sam Stark](https://github.com/sjstark)
 ***
-
-img[src*="#thumbnail"] {
-  width:20px;
-  height:20px;
-}
