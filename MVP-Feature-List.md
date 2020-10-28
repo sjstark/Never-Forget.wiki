@@ -4,27 +4,46 @@ Minimum Viable Product Feature List
 
 * Hosted on a live link that never sleeps
 
-## 2. Splashpage
-
-## 3. New account creation, login, and guest/demo login
+## 2. New account creation, login, and guest/demo login
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating and viewing Tasks)
 
-## 4. Tasks
+## 3. Tasks
 
 * Logged in users can create tasks
 * Logged in users can view a list of tasks on their homepage
 * Logged in users can edit existing tasks
+* Logged in users can delete from their existing tasks
+* Logged in users can mark their tasks as complete or incomplete
+* Tasks may be assigned with the following properties:
+  * Due Date
+  * Start Date
+  * Priority
+  * List or tag* (feature to be implemented)
+  * Repeat
+  * Location
+  * Estimate
+  * Assigned to
 
-## 5. Lists
+## 4. Lists
 
-## 6. List Summary (time, num tasks, num completed)
+* Logged in users can create lists (eg. 'Personal' or 'Work' lists)
+* Logged in users can assign tasks for cetain lists
+* Logged in users can view all tasks that have been marked for a list
+* Logged in users can edit or remove list names
 
-## 7. Search
+## 5. List Summary
 
-## 6. Production README
+* Logged in users can see a side by side comparison of their tasks complete vs incomplete
+* Users can see an estimated time for completing unfinished tasks
+
+## 6. Search
+
+* Users can search for tasks based off of key terms
+
+## 5. Production README
 
 * Brief explanation of what the app is and does
 * How to start development environment
@@ -35,6 +54,10 @@ Minimum Viable Product Feature List
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 8. Autocomplete SmartAdd of task properties (_Bonus_)
+## 7. Autocomplete SmartAdd of task properties (_Bonus_)
 
-## 9. Subtasks (_Bonus_)
+* Users will see a drop down suggestion list of task properties while typing in the task description
+
+## 8. Subtasks (_Bonus_)
+
+* Users can link tasks to other subtasks to further detail the work that needs to be done
