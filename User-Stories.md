@@ -13,10 +13,10 @@
 | [Mark Task As Complete](#Mark-Task-As-Complete) |
 | [Lists](#Lists) |
 | [Lists Summary](#Lists-Summary) |
-| [Tags](#Tags) |
-| [Completed vs Incomplete](#Completed-vs-Incomplete) |
+<!--| [Tags](#Tags) |--!>
+<!--| [Completed vs Incomplete](#Completed-vs-Incomplete) |--!>
 | [Search](#Search) |
-| [Notifications](#Notifications) |
+<!--| [Notifications](#Notifications) |--!>
 
 
 ## Splashpage
@@ -201,6 +201,7 @@ As a **logged in user viewing my task list**, I want to **have a simple view of 
    * And this happens
 2. Given this one 
 
+<!--
 ## Tags
 
 As a **logged in user**, I want to **be able to tag and sort my tasks by a tag name**, so that I can **have additional organization to my task list**.
@@ -228,6 +229,7 @@ As a **logged in user**, I want to **be able to tag and sort my tasks by a tag n
    * This happens
    * And this happens
 2. Given this one 
+--!>
 
 ## Search
 
@@ -243,6 +245,7 @@ As a **logged in user**, I want to **be able to search my existing tasks**, so t
    * And this happens
 2. Given this one 
 
+<!--
 ## Notifications
 
 As a **logged in user**, I want to **be notified when an upcoming task due date is near**, so that I can **be sure that I don't miss or forget a task**.
@@ -256,3 +259,4 @@ As a **logged in user**, I want to **be notified when an upcoming task due date 
    * This happens
    * And this happens
 2. Given this one 
+--!>
