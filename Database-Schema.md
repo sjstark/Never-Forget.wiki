@@ -23,16 +23,16 @@ Schema for PostgreSQL using Sequelize ORM
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`createdBy`|integer|not null, indexed|
+|`createdBy`|integer|not null, indexed, foreign key|
 |`title`|string|not null|
 |`isComplete`|boolean|not null, indexed, default false|
-|`listId`|integer|not null, indexed, default 1|
+|`listId`|integer|not null, indexed, default 1, foreign key|
 |`dueDate`|datetime|default null|
 |`startDate`|datetime|default null|
 |`repeats`|integer|default null|
 |`estimate`|datetime|default null|
-|`assignedTo`|integer|default null|
-|`locationId`|integer|default null|
+|`assignedTo`|integer|default null, foreign key|
+|`locationId`|integer|default null, foreign key|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
@@ -54,8 +54,8 @@ Schema for PostgreSQL using Sequelize ORM
 |-|-|-|
 |`id`|integer|not null, primary key|
 |`description`|string|not null|
-|`taskId`|integer|not null|
-|`createdBy`|integer|not null|
+|`taskId`|integer|not null, foreign key|
+|`createdBy`|integer|not null, foreign key|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
@@ -68,8 +68,8 @@ Schema for PostgreSQL using Sequelize ORM
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`taskId`|integer|not null|
-|`tagId`|integer|not null|
+|`taskId`|integer|not null, foreign key|
+|`tagId`|integer|not null, foreign key|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
