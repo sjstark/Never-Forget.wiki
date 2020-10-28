@@ -16,4 +16,4 @@ Schema for PostgreSQL using Sequelize ORM
 * Sequelize `hasMany` `Tasks` association
   * Through `Tasks.createdBy`
   * Through `Tasks.assignedTo`
-* Sequelize `hasMany` `Notes association
+* Sequelize `hasMany` `Notes` association
