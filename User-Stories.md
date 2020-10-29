@@ -1,22 +1,19 @@
 | Features |
 |----------|
-| [Splashpage](#Splashpage) |
-| [Login](#Login) |
-| [Signup](#Signup) |
-| [Demo User](#Demo-User) |
-| [Logout](#Logout) |
-| [See All Tasks](#See-All-Tasks) |
-| [Task Summary](#Task-Summary) |
-| [Create Task](#Create-Task) |
-| [Edit A Task](#Edit-A-Task) |
-| [Delete A Task](#Delete-A-Task) |
-| [Mark Task As Complete](#Mark-Task-As-Complete) |
-| [Lists](#Lists) |
-| [Lists Summary](#Lists-Summary) |
-<!--| [Tags](#Tags) |--!>
-<!--| [Completed vs Incomplete](#Completed-vs-Incomplete) |--!>
-| [Search](#Search) |
-<!--| [Notifications](#Notifications) |--!>
+| [1Splashpage](#Splashpage) |
+| [2Login](#Login) |
+| [3Signup](#Signup) |
+| [1Demo User](#Demo-User) |
+| [2Logout](#Logout) |
+| [3See All Tasks](#See-All-Tasks) |
+| [1Task Summary](#Task-Summary) |
+| [2Create Task](#Create-Task) |
+| [3Edit A Task](#Edit-A-Task) |
+| [1Delete A Task](#Delete-A-Task) |
+| [2Mark Task As Complete](#Mark-Task-As-Complete) |
+| [3Lists](#Lists) |
+| [1Lists Summary](#Lists-Summary) |
+| [2Search](#Search) |
 
 
 ## Splashpage
