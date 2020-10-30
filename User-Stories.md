@@ -244,19 +244,20 @@ As a **logged in user viewing my task list**, I want to **be able to edit an exi
 * How does the user edit a task?
    * From all tasks page the user clicks on an individual task to be edited.
 * What is the user allowed to edit?
-   * Task name. Date and time due.
-   * Task notes.
+   * Task name
+   * Date and time due
+   * Task notes
 
 ### Acceptance Criteria
 * **Given** the user is on all task page, 
-   * **When** the user clicks an individual task, they are 
-   * **Then** redirected to the “/edit-page”
-* **When** user is on “/edit-page”
-   * **Then** they are allowed to rename task “/task/edit/:id(\\d+)”
-   * **When** task is edited
-   * **Then** the user clicks on the Update button and is redirected(“/”)
-   * **When** user changes mind to update
-   * **Then** user clicks on Cancel button and is redirected(“/”)
+   * **When** the user clicks an individual task
+   * **Then** an edit form with task information will be seen on the right side of the page (`/:id`)
+* **When** user is viewing the edit form
+   * **Then** they are allowed to rename task 
+* **When** task is edited
+   * **Then** the user clicks on the Update button and is redirected (`/app` or their previous list view)
+* **When** user changes mind to update
+   * **Then** user clicks on Cancel button and is redirected (`/app` or their previous list view)
 
 ## Delete a Task
 
