@@ -46,17 +46,45 @@ As a **user that first comes to the website**, I want to **land on a home page w
 
 ## Login
 
-As a **an existing user that's not logged in**, I want to **be directed to a login page**, so that I can **login to my account**.
+As a **an existing user that's not logged in**, I want to **be directed to a login page**, so that I can **log in to my account**.
 
 ### Questions
-* What if a user has forgotten their password?
-   * A user will find a 'forgot password' button below the login form.
+
+- Will the user be instructed to enter a username or email address to log in?
+  - A user will be instructed to enter either a valid username or email address and a password
+- What if a user enters incorrect credentials?
+  - A user will be notified if one or more fields are not valid
+- What if a user submits the log in form with empty fields?
+  - A user will be notified of the error and be asked to provide valid inputs
+- What if a user has forgotten their password? (candidate for bonus?)
+  - A user will find a 'forgot password' button below the login form
+- What route will be used for the login page?
+  - A user will log in via the `/login` route
+- Where should the user be redirected after successfully logging in?
+  - A user will be redirected to the `/` (do we want to make it `/home` or `/app`?) route, the homepage
+- Will the user login use session-based or token-based authentication?
+  - The application will use session-based authentication
 
 ### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
+
+1. Given that I'm an existing user
+   - When I'm on the /login route
+   - Then there will be a log in form with an email/username field and a password field, as well as a submit button
+2. When I try to log in with incorrect credentials
+   - Then I will be notified if one or more fields are not valid via an error message at the top of the form
+3. When I try to log in with one or more empty fields
+   - Then I will be instructed to provide valid inputs via an error message at the top of the form
+4. Given that I'm an existing user (candidate for bonus?)
+   - When I forget my password
+   - Then I will be provided a 'forgot password' link to reset the password
+5. When I try to log in with valid credentials and submit the form by clicking the "Log in" button
+   - Then I will be redirected to the `/` route – i.e. the homepage
+6. Given that I'm a logged in user
+   - When I click refresh on the homepage (`/` route)
+   - Then I will remain logged in
+7. Given that I'm a logged out user
+   - When I click refresh on the homepage (`/` route)
+   - Then I will be redirected to the `/login` route
 
 ## Signup
 
@@ -113,17 +141,27 @@ As a **potential new user**, I want to **login without supplying my personal inf
 
 ## Logout
 
-As a **logging out user**, I want to **logged out confirmation page**, so that I can **confirm that I've logged out**.
+As a **logged in user**, I want to **log out of my account**, so that I can **remove access to my account details – including my tasks – to other users on the device**.
 
 ### Questions
-* Example?
-   * Example.
+
+- How will a user be able to log out?
+  - A user will be able to access a log out button on the navigation bar at the top of the page
+- Where should the user be redirected after successfully logging out?
+  - A user will be redirected to the `/` route, the homepage
+- What will happen to the user's session when he/she successfully logs out?
+  - The user's session will end when it logs out, therefore its privileges will expire
+- What if the user hits the backspace button after successfully logging out?
+  - Given that the user's privileges expired after logging out, he/she will be redirected to the `/login` route
 
 ### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
+
+1. Given that I'm a logged in user
+   - When I'm on the `/` route
+   - Then there will be a navigation bar at the top that will include a log out button for the user to click
+2. Given that I'm a user that has recently logged out
+   - When I try to click the back button to go to the previous page (`/` route)
+   - Then I will be redirected to the `/login` route, as my session expired when I logged out
 
 ## See All Tasks
 
@@ -161,14 +199,39 @@ As a **logged in user viewing my task list**, I want to **click on a task**, so 
 As a **logged in user viewing my task list**, I want to **be able to create a new task**, so that I can **expand my task list**.
 
 ### Questions
-* What if the same task already exists?
-   * User will be notified that there is a similar pre-existing task on their list.
+
+- Will there be a separate route to create a task, or can they add it right on the home page?
+  - A user will be able to create tasks right on the home page (`/`), or within a list of taks
+- Will there be a form for a user to input task information?
+  - A user will be provided a form at the top of the default view on the home page to create tasks
+- What input fields will be on the form for a user to fill out?
+  - A user will have the following options on the form, at a minimum:
+    - Title,
+    - Due date,
+    - List, and
+    - Estimated time to complete
+- Will there be required fields for the user to create the task?
+  - Only the task title will be required
+- What if a user tries to create a task with the same title?
+  - The user will still be able to add a task with the same title
+- How will a user create the task after filling out the information?
+  - A user will be able to click a "Add Task" button once the title field is filled out
+- What will happen to the task after it is created?
+  - A user will be able to see the newly-created task in the list that he/she assigned it to, or in the default view if not assigned to a list
+- Will the user be redirected after creating a new task?
+  - A user will not be redirected, as the task will be displayed on the home page upon creation
 
 ### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
+
+1. Given that I'm a logged in user
+   - When I'm on the `/` route
+   - Then there will be a form with a title and an options field, as well as a submit button
+2. When I try to create a task without a title
+   - Then I will see a disbaled "Add Task" button
+3. When I try to create a task with at least a title filled out
+   - Then I will be able to click an "Add Task" button to create a task
+4. When I try to create a task with additional properties
+   - Then I will see option fields to add customization to my task (e.g. due dates, list/category, estimated time to complete)
 
 ## Edit a Task
 
@@ -219,17 +282,29 @@ As a **logged in user viewing my task list**, I want to **be able to delete, and
 
 ## Mark Task As Complete
 
-As a **logged in user viewing my task list**, I want to **be able to mark tasks as complete**, so that I can **hide them from my main task list and focus on incomplete tasks**.
+As a **logged in user viewing my task list**, I want to **be able to mark tasks as completed**, so that I can **hide them from my main task list and focus on incomplete tasks**.
 
 ### Questions
-* Example?
-   * Example.
+
+- How will the user mark a task as completed?
+  - A user will be able to first select a task, then there will be a button at the top to mark the selcted task(s) as completed
+- What happens to the task once it is marked completed?
+  - The task will be removed from the default view (incomplete tasks)
+  - The user will also receive a temporary alert saying that task has been completed, along with an "undo" link
+- What if a user accidentally marks the task?
+  - A user will have the ability to click the "undo" link to undo the last action, and the task will be marked as incomplete
+- Will there be required fields for the user to create the task?
+  - Only the task title will be required
 
 ### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
+
+1. Given that I'm a logged in user
+   - When I'm viewing a list of incompleted tasks and I select a task
+   - Then there will be a an option at the top of the page to mark the task as completed
+2. When I mark a task as completed
+   - Then I will a notification at the top of the page saying that the task has been completed, along with an "undo" link
+3. When I mark a task as completed by accident
+   - Then I will be able to click an "undo" link that will undo my last accion, and place the task back in the incomplete section
 
 ## Lists
 
