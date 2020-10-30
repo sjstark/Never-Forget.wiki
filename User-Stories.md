@@ -23,12 +23,26 @@ As a **user that first comes to the website**, I want to **land on a home page w
 ### Questions
 * What if a user has never heard of our website?
    * User will find an about us link that goes to a static '/about-us' route with relevant information.
+   * User will find a `Demo` button that will have a prefilled login for access to the website.
+* What if I come to the website and have not created an account?
+   * User will see a `Sign up` button in the navigation bar of the page.
+   * `Sign Up` button will be highlighted/accented to stand out from the rest of the nav bar.
+* What if I come to the website and am not logged in?
+   * User will see a `Log In` button in the nav bar of the front splash page in order to log in to existing accounts.
+* What if I come to the website and I've previously logged in during my current browsing session?
+   * The website will store session IDs in the cookies of the website in order to have logins persist.
+   * Users will be routed directly to their tasks list rather than the splash page.
+* How long should the session token last?
+   * The session token should expire 1 day after creation to protect the user's content.
 
 ### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
+1. **Given** that I'm a logged-out user
+   * **When** I'm on the `/` route
+   * **Then** there will be a navigation bar with login, demo, and sign up buttons
+
+2. **Given** that I'm a logged-in user
+   * **When** I navigate to the `/` route
+   * **Then** I will be redirected to a task list showing my tasks at the `/app` route.
 
 ## Login
 
@@ -77,6 +91,26 @@ As a **a new user that's not registered**, I want to **be directed to a signup p
 	*Then user will see an error message “Not a valid password” will be displayed
 
 
+## Demo User
+
+As a **potential new user**, I want to **login without supplying my personal information**, so that I can **preview the features of the website**.
+
+### Questions
+* What will happen when I click on the demo user button?
+   * User will be routed to the login page with the values pre-filled with the login credentials for `Demo User`
+* What will the demo user see when they log in?
+   * The demo user's account will see an example of a task list with all functional features
+   * The demo user's account will have a list for work and personal.
+
+### Acceptance Criteria
+1. **Given** that I'm not logged in
+   * **When** I click the `Demo` link in the nav bar
+   * **Then** I will be rerouted to the `/login` path with the login form filled in for a demo user account
+
+2. **Given** I've selected to login as a demo user
+   * **When** I click login
+   * **Then** I will be redirected to the `/app` route with the contents of a demo user shown.
+
 ## Logout
 
 As a **logging out user**, I want to **logged out confirmation page**, so that I can **confirm that I've logged out**.
@@ -109,14 +143,18 @@ As a logged in user, I want to see all of my tasks with dates and relevant infor
 As a **logged in user viewing my task list**, I want to **click on a task**, so that I can **see relevant information about said task**.
 
 ### Questions
-* Example?
-   * Example.
+* Where will information be displayed about a task?
+   * Title
+   * Due Date
+   * Estimate for time to complete
+   * List task is in
+* What if I want to change something about the task?
+   * Editing fields will be available for the task.
 
 ### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
+1. **Given** that I'm logged in
+   * **When** I click on a task
+   * **Then** I will see details appear for the task. The details will be displayed on the screen for me to edit.
 
 ## Create Task
 
@@ -162,13 +200,22 @@ As a **logged in user viewing my task list**, I want to **be able to delete, and
 
 ### Questions
 * What if a user accidentally deletes the wrong task?
-   * A temporary modal will appear in the header of the app with an undo option for the user to revert changes.
+   * A temporary modal or a delete confimation will appear in the header of the app with an undo option for the user to revert changes.
+* Where will I be directed once I delete a task?
+   * After deleting a task, the user will be redirected back to their task list that they were working in.
 
 ### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
+1. **Given** that I'm a logged in user
+   * **When** I click a task
+   * **Then** a delete button will appear.
+
+2. **Given** that I'm a logged in user
+   * **When** I click the delete button
+   * **Then** a delete confirmation will appear, verifying that I want to delete my task.
+
+3. **Given** that I'm a logged in user
+   * **When** I confirm my deletion
+   * **Then** I will return to looking at my task list with that task removed and deleted.
 
 ## Mark Task As Complete
 
