@@ -27,7 +27,8 @@ Minimum Viable Product Feature List
 * Logged in users can create lists (eg. 'Personal' or 'Work' lists)
 * Logged in users can assign tasks for certain lists
 * Logged in users can view all tasks that have been marked for a list
-* Logged in users can edit or remove list names
+* Logged in users can edit list names
+* Logged in users can delete lists
 
 ## 5. List Summary
 
