@@ -22,7 +22,6 @@ As a **user that first comes to the website**, I want to **land on a home page w
 
 ### Questions
 * What if a user has never heard of our website?
-   * User will find an about us link that goes to a static '/about-us' route with relevant information.
    * User will find a `Demo` button that will have a prefilled login for access to the website.
 * What if I come to the website and have not created an account?
    * User will see a `Sign up` button in the navigation bar of the page.
@@ -46,22 +45,20 @@ As a **user that first comes to the website**, I want to **land on a home page w
 
 ## Login
 
-As a **an existing user that's not logged in**, I want to **be directed to a login page**, so that I can **log in to my account**.
+As **an existing user that's not logged in**, I want to **be directed to a login page**, so that I can **log in to my account**.
 
 ### Questions
 
-- Will the user be instructed to enter a username or email address to log in?
-  - A user will be instructed to enter either a valid username or email address and a password
+- Will the user be instructed to enter a email address to log in?
+  - A user will be instructed to enter a valid email address and a password
 - What if a user enters incorrect credentials?
-  - A user will be notified if one or more fields are not valid
+  - A user will be notified that their credentials were not valid
 - What if a user submits the log in form with empty fields?
   - A user will be notified of the error and be asked to provide valid inputs
-- What if a user has forgotten their password? (candidate for bonus?)
-  - A user will find a 'forgot password' button below the login form
 - What route will be used for the login page?
   - A user will log in via the `/login` route
 - Where should the user be redirected after successfully logging in?
-  - A user will be redirected to the `/` (do we want to make it `/home` or `/app`?) route, the homepage
+  - A user will be redirected to the `/app` route, the homepage
 - Will the user login use session-based or token-based authentication?
   - The application will use session-based authentication
 
@@ -74,50 +71,36 @@ As a **an existing user that's not logged in**, I want to **be directed to a log
    - Then I will be notified if one or more fields are not valid via an error message at the top of the form
 3. When I try to log in with one or more empty fields
    - Then I will be instructed to provide valid inputs via an error message at the top of the form
-4. Given that I'm an existing user (candidate for bonus?)
-   - When I forget my password
-   - Then I will be provided a 'forgot password' link to reset the password
-5. When I try to log in with valid credentials and submit the form by clicking the "Log in" button
-   - Then I will be redirected to the `/` route – i.e. the homepage
-6. Given that I'm a logged in user
-   - When I click refresh on the homepage (`/` route)
+4. When I try to log in with valid credentials and submit the form by clicking the "Log in" button
+   - Then I will be redirected to the `/app` route – i.e. the homepage
+5. Given that I'm a logged in user
+   - When I click refresh on the homepage (`/app` route)
    - Then I will remain logged in
-7. Given that I'm a logged out user
-   - When I click refresh on the homepage (`/` route)
-   - Then I will be redirected to the `/login` route
 
 ## Signup
 
 As a **a new user that's not registered**, I want to **be directed to a signup page**, so that I can **create an account**.
 
-##Question:
-  What info are we collecting from the user?
-	*Sign up form will require firstName, lastName,email, username, password
-##Acceptance Criteria:
-	*Given that I’m a new user
-	*When I click sign-up
-	*Then I will be prompted to enter info on form or check out Demo.
-	
-##Question:
-  Where should the user be redirected after sign-up?
-	*The  Home Page/Task Page
-##Acceptance Criteria
-	*When I click on the submit button.
-	*Then redirected to “/” route
+### Question:
+* What info are we collecting from the user?
+   * Sign up form will require firstName, lastName, email, username, password
+* Where should the user be redirected after sign-up?
+   * The  Home Page/Task Page (`/app` route)
+* What happens if the user has signed up previously?
+   * A prompt is given that user with email/username already exists
+* What are the password requirements?
+   * Min 8 character length with Lower/Uppercase letters and at least one number.
 
-##Question:
- What happens if the user has signed up previously?
-	*A prompt is given that user already exists
-##Acceptance Criteria
-	*When trying to fill out the form existing user and press submit button
-	*Then at the bottom of the form I will see a red message “User already exists”
-##Question:
-  What are the password requirements?
-	*Min 8 character length with Lower/Uppercase letters and at least one number.
-##Acceptance Criteria:
-	*When created password doesn’t meet specified requirements 
-	*Then user will see an error message “Not a valid password” will be displayed
-
+### Acceptance Criteria:
+* **Given** that I’m a new user
+   * **When** I click sign-up
+   * **Then** I will be prompted to enter info on form or check out Demo.
+* **When** I click on the submit button.
+   * **Then** redirected to `/app` route
+* **When** trying to fill out the form existing user and press submit button
+   * **Then** at the bottom of the form I will see a red message “User already exists”
+* **When** created password doesn’t meet specified requirements 
+   * **Then** user will see an error message “Not a valid password” will be displayed
 
 ## Demo User
 
