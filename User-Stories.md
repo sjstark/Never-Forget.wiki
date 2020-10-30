@@ -48,29 +48,34 @@ As a **an existing user that's not logged in**, I want to **be directed to a log
 
 As a **a new user that's not registered**, I want to **be directed to a signup page**, so that I can **create an account**.
 
-### Questions
-* Example?
-   * Example.
+##Question:
+  What info are we collecting from the user?
+	*Sign up form will require firstName, lastName,email, username, password
+##Acceptance Criteria:
+	*Given that I’m a new user
+	*When I click sign-up
+	*Then I will be prompted to enter info on form or check out Demo.
+	
+##Question:
+  Where should the user be redirected after sign-up?
+	*The  Home Page/Task Page
+##Acceptance Criteria
+	*When I click on the submit button.
+	*Then redirected to “/” route
 
-### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
+##Question:
+ What happens if the user has signed up previously?
+	*A prompt is given that user already exists
+##Acceptance Criteria
+	*When trying to fill out the form existing user and press submit button
+	*Then at the bottom of the form I will see a red message “User already exists”
+##Question:
+  What are the password requirements?
+	*Min 8 character length with Lower/Uppercase letters and at least one number.
+##Acceptance Criteria:
+	*When created password doesn’t meet specified requirements 
+	*Then user will see an error message “Not a valid password” will be displayed
 
-## Demo User
-
-As a **potential new user**, I want to **login without supplying my personal information**, so that I can **preview the features of the website**.
-
-### Questions
-* Example?
-   * Example.
-
-### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
 
 ## Logout
 
@@ -88,17 +93,16 @@ As a **logging out user**, I want to **logged out confirmation page**, so that I
 
 ## See All Tasks
 
-As a **logged in user**, I want to **see all of my tasks with dates and relevant information**, so that I can **prioritize my task list**.
+As a logged in user, I want to see all of my tasks with dates and relevant information, so that I can prioritize my task list.
 
-### Questions
-* Example?
-   * Example.
+#Question:
+  *How do I see all tasks with dates and relevant information?
+  *From the home page click on All Tasks.
+#Acceptance Criteria
+  *Given that I’m a logged-in user
+  *When I navigate to the “/all-tasks route 
+  *Then I will be directed to my task list
 
-### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
 
 ## Task Summary
 
@@ -132,15 +136,25 @@ As a **logged in user viewing my task list**, I want to **be able to create a ne
 
 As a **logged in user viewing my task list**, I want to **be able to edit an existing task**, so that I can **correct any mistakes, or make amendments**.
 
-### Questions
-* Example?
-   * Example.
+##Question:
+  How does the user edit a task?
+	*From all tasks page the user clicks on an individual task to be edited.
+##Acceptance Criteria
+	*Given the user is on all task page, 
+        *When the user clicks an individual task, they are 
+ 	*Then redirected to the “/edit-page”
+##Question 2:
+        *What is the user allowed to edit?
+	*Task name. Date and time due.
+	*Task notes.
+##Acceptance Criteria
+	*When user is on “/edit-page”
+	*Then they are allowed to rename task “/task/edit/:id(\\d+)”
+	*When task is edited
+	*Then the user clicks on the Update button and is redirected(“/”)
+	*When user changes mind to update
+	*Then user clicks on Cancel button and is redirected(“/”)
 
-### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
 
 ## Delete a Task
 
