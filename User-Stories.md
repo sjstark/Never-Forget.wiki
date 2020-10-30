@@ -188,15 +188,31 @@ As a **logged in user viewing my task list**, I want to **be able to mark tasks 
 
 As a **logged in user viewing my task list**, I want to **filter my tasks based on lists**, so that I can **manage tasks in an orderly fashion.**
 
-### Questions
-* Example?
-   * Example.
+##Question:
+  How does a user rename a list?
+	*Clicks on the options button to select the rename list.
+##Acceptance Criteria
+   *Given user is on the home page, when user clicks options button
+   *Then option with rename and remove pop up.
+   *When the user selects rename.
+   *Then a modal pops up allowing user to rename list “/list-name/edit/:id(\\d+)”
+   *When edited the user clicks save/update.
+   *Then redirected to homepage (“/”)
 
-### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
+##Question:
+  How does a user remove a list?
+	*Clicks on the options button to select remove list.
+
+##Acceptance Criteria
+	*Given user is on the home page, when user clicks options button
+        *Then option with rename and remove pop up.
+        *When the user selects remove.
+        *Then a modal pops up prompting user to remove list “/list-name/delete/:id(\\d+)”
+        *When the user clicks remove list
+        *Then list is removed and user is  redirected to homepage (“/”)
+        *When user clicks cancel
+        *Then changes have occurred and the user is redirected to the homepage.
+
 
 ## Lists Summary
 
