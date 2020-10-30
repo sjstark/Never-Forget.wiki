@@ -265,7 +265,7 @@ As a **logged in user viewing my task list**, I want to **be able to delete, and
 
 ### Questions
 * What if a user accidentally deletes the wrong task?
-   * A temporary modal or a delete confimation will appear in the header of the app with an undo option for the user to revert changes.
+   * A delete confirmation will appear in the header of the app to verify the deletion.
 * Where will I be directed once I delete a task?
    * After deleting a task, the user will be redirected back to their task list that they were working in.
 
