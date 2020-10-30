@@ -90,6 +90,9 @@ As a **a new user that's not registered**, I want to **be directed to a signup p
    * A prompt is given that user with email/username already exists
 * What are the password requirements?
    * Min 8 character length with Lower/Uppercase letters and at least one number.
+* What if I failed a creation attempt?
+   * The user's filled out fields will keep the placeholder values that they previously submitted.
+   * The user will be notified which field has an error with appropriate error messages.
 
 ### Acceptance Criteria:
 * **Given** that I’m a new user
@@ -131,7 +134,7 @@ As a **logged in user**, I want to **log out of my account**, so that I can **re
 - How will a user be able to log out?
   - A user will be able to access a log out button on the navigation bar at the top of the page
 - Where should the user be redirected after successfully logging out?
-  - A user will be redirected to the `/` route, the homepage
+  - A user will be redirected to the `/` route, the splashpage
 - What will happen to the user's session when he/she successfully logs out?
   - The user's session will end when it logs out, therefore its privileges will expire
 - What if the user hits the backspace button after successfully logging out?
@@ -140,23 +143,32 @@ As a **logged in user**, I want to **log out of my account**, so that I can **re
 ### Acceptance Criteria
 
 1. Given that I'm a logged in user
-   - When I'm on the `/` route
+   - When I'm on the `/app` route
    - Then there will be a navigation bar at the top that will include a log out button for the user to click
 2. Given that I'm a user that has recently logged out
-   - When I try to click the back button to go to the previous page (`/` route)
+   - When I try to click the back button to go to the previous page (`/app` route)
    - Then I will be redirected to the `/login` route, as my session expired when I logged out
 
 ## See All Tasks
 
 As a logged in user, I want to see all of my tasks with dates and relevant information, so that I can prioritize my task list.
 
-#Question:
-  *How do I see all tasks with dates and relevant information?
-  *From the home page click on All Tasks.
-#Acceptance Criteria
-  *Given that I’m a logged-in user
-  *When I navigate to the “/all-tasks route 
-  *Then I will be directed to my task list
+### Question:
+
+* How do I see all tasks with dates and relevant information?
+   * From the home page click on All Tasks.
+* How will the tasks be organized?
+   * The tasks should be ordered by their due date (ascending) by default.
+* What if I want to create/edit/delete a task?
+   * A [`Create Task`](#Create-Task) feature will be above the task list
+   * A [`Edit a Task`](#Edit-a-Task) feature will be available when clicking on a task
+   * A [`Delete a Task`](#Delete-a-Task) feature will be available when clicking on a task
+
+### Acceptance Criteria
+
+* **Given** that I’m a logged-in user
+   * **When** I navigate to the `/app` route 
+   * **Then** I will be directed to my task list
 
 
 ## Task Summary
