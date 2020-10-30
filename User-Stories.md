@@ -336,19 +336,22 @@ As a **logged in user viewing my task list**, I want to **filter my tasks based 
         *Then changes have occurred and the user is redirected to the homepage.
 
 
-## Lists Summary
+##Lists Summary
+As a **logged in user viewing my task list**, I want to **have a simple view of the number of tasks left I have to complete versus the number of tasks left I need to complete**, so that **I can know how far into my task list I am and feel good about myself.**
 
-As a **logged in user viewing my task list**, I want to **have a simple view of the number of tasks left I have to complete versus the number of tasks left I need to complete**, so that I can **know how far into my task list I am and feel good about myself**.
+###Questions
+* What happens if a user clicks on their list? 
+   * I It will show them their lists along with a sidebar with details about that list. 
+* What happens if the user adds, edits, deletes, or completes a task on that list?
+   * The list summary div will update the information that it has to include the changes
 
-### Questions
-* What happens if I click on completed?
-   * I will get a list of completed tasks
-
-### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
+###Acceptance Criteria
+1. Given that I’m a logged in user
+   * When I navigate to any list page
+   * A side div appears on the right hand side of the screen with the number of tasks incomplete, completed, and the sum of the time estimates for each task
+2. Given that I’m a logged in user
+   * When I complete, add, edit, or remove a task
+   * The list summary automatically updates to factor in all changes
 
 
 ## Tags
@@ -380,19 +383,30 @@ As a **logged in user**, I want to **be able to tag and sort my tasks by a tag n
 2. Given this one 
 
 
-## Search
 
-As a **logged in user**, I want to **be able to search my existing tasks**, so that I can **find tasks based on keywords or phrases**.
+##Search
+As a **logged in user on any page**, I want to **have a search bar at the top of the page**, so that I can **easily look for tasks and have them appear on the page.**
 
-### Questions
-* Example?
-   * Example.
+###Questions
+* What happens if a user clicks on the search bar?
+   * There will be no auto-complete or special popups. Users will submit their queries when they’re done typing
+* What happens when a user submits a query?
+   * The website will submit a request to the API, gather all the tasks (from everywhere) that fit that query, and then show those tasks on a page that looks like the inbox, but with just those tasks that match the query. The url should look something like this: /app/#search/query
+* What happens if no tasks match the query?
+   * No tasks will appear on the page, and instead some text will show up alerting the user that no matches were found.
+* What happens if I click on a task that has been queried?
+   * The details of that task should appear as detailed in the Tasks section of the user stories. The url should look like this: /app/#search/query/taskId
 
-### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
+###Acceptance Criteria
+1. Given that I’m a logged in user
+   * When I look at the top of any page
+   * A search bar should be available for me to submit queries
+2. Given that I’m a logged in user
+   * When I submit a query
+   * All relevant tasks will appear in the task list part of the page
+3. Given that I’m a logged in user
+   * When I submit a query that matches no tasks
+   * Text appears where the tasks usually are saying that we were unable to find any matching tasks
 
 
 ## Notifications
