@@ -163,6 +163,8 @@ As a logged in user, I want to see all of my tasks with dates and relevant infor
    * A [`Create Task`](#Create-Task) feature will be above the task list
    * A [`Edit a Task`](#Edit-a-Task) feature will be available when clicking on a task
    * A [`Delete a Task`](#Delete-a-Task) feature will be available when clicking on a task
+* What route will the See All Tasks view live on?
+   * The user will be routed to `/app/all` in order to see a list of all tasks.
 
 ### Acceptance Criteria
 
@@ -176,18 +178,23 @@ As a logged in user, I want to see all of my tasks with dates and relevant infor
 As a **logged in user viewing my task list**, I want to **click on a task**, so that I can **see relevant information about said task**.
 
 ### Questions
-* Where will information be displayed about a task?
+
+* Where on the page can I see more information about my tasks?
+   * After clicking on a task, task details will appear on the right half of the web page.
+* What information will be displayed about a task?
    * Title
    * Due Date
    * Estimate for time to complete
    * List task is in
 * What if I want to change something about the task?
    * Editing fields will be available for the task.
+* Will the user be redirected?
+   * The user should not notice an webpage being redirect, but the URL will query for `/:id` where `req.params.id` is the task id.
 
 ### Acceptance Criteria
 1. **Given** that I'm logged in
    * **When** I click on a task
-   * **Then** I will see details appear for the task. The details will be displayed on the screen for me to edit.
+   * **Then** I will see details appear to the right for the task. The details will be displayed on the screen for me to edit.
 
 ## Create Task
 
@@ -196,7 +203,7 @@ As a **logged in user viewing my task list**, I want to **be able to create a ne
 ### Questions
 
 - Will there be a separate route to create a task, or can they add it right on the home page?
-  - A user will be able to create tasks right on the home page (`/`), or within a list of taks
+  - A user will be able to create tasks right on the home page (`/app`), or within a list of task
 - Will there be a form for a user to input task information?
   - A user will be provided a form at the top of the default view on the home page to create tasks
 - What input fields will be on the form for a user to fill out?
@@ -210,7 +217,7 @@ As a **logged in user viewing my task list**, I want to **be able to create a ne
 - What if a user tries to create a task with the same title?
   - The user will still be able to add a task with the same title
 - How will a user create the task after filling out the information?
-  - A user will be able to click a "Add Task" button once the title field is filled out
+  - A user will be able to click an "Add Task" button once the title field is filled out
 - What will happen to the task after it is created?
   - A user will be able to see the newly-created task in the list that he/she assigned it to, or in the default view if not assigned to a list
 - Will the user be redirected after creating a new task?
@@ -218,39 +225,38 @@ As a **logged in user viewing my task list**, I want to **be able to create a ne
 
 ### Acceptance Criteria
 
-1. Given that I'm a logged in user
-   - When I'm on the `/` route
-   - Then there will be a form with a title and an options field, as well as a submit button
-2. When I try to create a task without a title
-   - Then I will see a disbaled "Add Task" button
-3. When I try to create a task with at least a title filled out
-   - Then I will be able to click an "Add Task" button to create a task
-4. When I try to create a task with additional properties
-   - Then I will see option fields to add customization to my task (e.g. due dates, list/category, estimated time to complete)
+1. **Given** that I'm a logged in user
+   - **When** I'm on the `/app` route
+   - **Then** there will be a form with a title and an options field, as well as a submit button
+2. **When** I try to create a task without a title
+   - **Then** I will see a disabled "Add Task" button
+3. **When** I try to create a task with at least a title filled out
+   - **Then** I will be able to click an "Add Task" button to create a task
+4. **When** I try to create a task with additional properties
+   - **Then** I will see option fields to add customization to my task (e.g. due dates, list/category, estimated time to complete)
 
 ## Edit a Task
 
 As a **logged in user viewing my task list**, I want to **be able to edit an existing task**, so that I can **correct any mistakes, or make amendments**.
 
-##Question:
-  How does the user edit a task?
-	*From all tasks page the user clicks on an individual task to be edited.
-##Acceptance Criteria
-	*Given the user is on all task page, 
-        *When the user clicks an individual task, they are 
- 	*Then redirected to the “/edit-page”
-##Question 2:
-        *What is the user allowed to edit?
-	*Task name. Date and time due.
-	*Task notes.
-##Acceptance Criteria
-	*When user is on “/edit-page”
-	*Then they are allowed to rename task “/task/edit/:id(\\d+)”
-	*When task is edited
-	*Then the user clicks on the Update button and is redirected(“/”)
-	*When user changes mind to update
-	*Then user clicks on Cancel button and is redirected(“/”)
+### Question:
 
+* How does the user edit a task?
+   * From all tasks page the user clicks on an individual task to be edited.
+* What is the user allowed to edit?
+   * Task name. Date and time due.
+   * Task notes.
+
+### Acceptance Criteria
+* **Given** the user is on all task page, 
+   * **When** the user clicks an individual task, they are 
+   * **Then** redirected to the “/edit-page”
+* **When** user is on “/edit-page”
+   * **Then** they are allowed to rename task “/task/edit/:id(\\d+)”
+   * **When** task is edited
+   * **Then** the user clicks on the Update button and is redirected(“/”)
+   * **When** user changes mind to update
+   * **Then** user clicks on Cancel button and is redirected(“/”)
 
 ## Delete a Task
 
