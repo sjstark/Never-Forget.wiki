@@ -301,42 +301,38 @@ As a **logged in user viewing my task list**, I want to **be able to mark tasks 
 ### Acceptance Criteria
 
 1. Given that I'm a logged in user
-   - When I'm viewing a list of incompleted tasks and I select a task
+   - When I'm viewing a list of incomplete tasks and I select a task
    - Then there will be a an option at the top of the page to mark the task as completed
 2. When I mark a task as completed
    - Then I will a notification at the top of the page saying that the task has been completed, along with an "undo" link
 3. When I mark a task as completed by accident
-   - Then I will be able to click an "undo" link that will undo my last accion, and place the task back in the incomplete section
+   - Then I will be able to click an "undo" link that will undo my last action, and place the task back in the incomplete section
 
 ## Lists
 
 As a **logged in user viewing my task list**, I want to **filter my tasks based on lists**, so that I can **manage tasks in an orderly fashion.**
 
-##Question:
-  How does a user rename a list?
-	*Clicks on the options button to select the rename list.
-##Acceptance Criteria
-   *Given user is on the home page, when user clicks options button
-   *Then option with rename and remove pop up.
-   *When the user selects rename.
-   *Then a modal pops up allowing user to rename list “/list-name/edit/:id(\\d+)”
-   *When edited the user clicks save/update.
-   *Then redirected to homepage (“/”)
+### Question:
+* How does a user rename a list?
+   * Clicks on the options button to select the rename list.
+* How does a user remove a list?
+   * Clicks on the options button to select remove list.
 
-##Question:
-  How does a user remove a list?
-	*Clicks on the options button to select remove list.
-
-##Acceptance Criteria
-	*Given user is on the home page, when user clicks options button
-        *Then option with rename and remove pop up.
-        *When the user selects remove.
-        *Then a modal pops up prompting user to remove list “/list-name/delete/:id(\\d+)”
-        *When the user clicks remove list
-        *Then list is removed and user is  redirected to homepage (“/”)
-        *When user clicks cancel
-        *Then changes have occurred and the user is redirected to the homepage.
-
+### Acceptance Criteria
+* **Given **user is on the home page, when user clicks options button
+   * **Then **option with rename and remove pop up.
+   * **When **the user selects rename.
+   * **Then **a modal pops up allowing user to rename list
+   * **When **edited the user clicks save/update.
+   * **Then **redirected to homepage (`/app`)
+* **Given **user is on the home page, when user clicks options button
+   * **Then **option with rename and remove pop up.
+   * **When **the user selects remove.
+   * **Then** a modal pops up prompting user to remove list
+   * **When **the user clicks remove list
+   * **Then **list is removed and user is  redirected to homepage (`/app`)
+   * **When **user clicks cancel
+   * **Then **changes have occurred and the user is redirected to the homepage.
 
 ##Lists Summary
 As a **logged in user viewing my task list**, I want to **have a simple view of the number of tasks left I have to complete versus the number of tasks left I need to complete**, so that **I can know how far into my task list I am and feel good about myself.**
@@ -354,37 +350,6 @@ As a **logged in user viewing my task list**, I want to **have a simple view of 
 2. Given that I’m a logged in user
    * When I complete, add, edit, or remove a task
    * The list summary automatically updates to factor in all changes
-
-
-## Tags
-
-As a **logged in user**, I want to **be able to tag and sort my tasks by a tag name**, so that I can **have additional organization to my task list**.
-
-### Questions
-* Example?
-   * Example.
-
-### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
-
-## Completed vs Incomplete
-
-As a **logged in user**, I want to **be able to tag and sort my tasks by a tag name**, so that I can **have additional organization to my task list**.
-
-### Questions
-* What happens if I complete all of my tasks.
-   * An on screen effect will appear.
-
-### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
-2. Given this one 
-
-
 
 ##Search
 As a **logged in user on any page**, I want to **have a search bar at the top of the page**, so that I can **easily look for tasks and have them appear on the page.**
@@ -409,17 +374,3 @@ As a **logged in user on any page**, I want to **have a search bar at the top of
 3. Given that I’m a logged in user
    * When I submit a query that matches no tasks
    * Text appears where the tasks usually are saying that we were unable to find any matching tasks
-
-
-## Notifications
-
-As a **logged in user**, I want to **be notified when an upcoming task due date is near**, so that I can **be sure that I don't miss or forget a task**.
-
-### Questions
-* Example?
-   * Example.
-
-### Acceptance Criteria
-1. Given this
-   * This happens
-   * And this happens
