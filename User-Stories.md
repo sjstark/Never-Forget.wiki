@@ -319,22 +319,22 @@ As a **logged in user viewing my task list**, I want to **filter my tasks based 
    * Clicks on the options button to select remove list.
 
 ### Acceptance Criteria
-* **Given **user is on the home page, when user clicks options button
-   * **Then **option with rename and remove pop up.
-   * **When **the user selects rename.
-   * **Then **a modal pops up allowing user to rename list
-   * **When **edited the user clicks save/update.
-   * **Then **redirected to homepage (`/app`)
-* **Given **user is on the home page, when user clicks options button
-   * **Then **option with rename and remove pop up.
-   * **When **the user selects remove.
+* **Given** user is on the home page, when user clicks options button
+   * **Then** option with rename and remove pop up.
+   * **When** the user selects rename.
+   * **Then** a modal pops up allowing user to rename list
+   * **When** edited the user clicks save/update.
+   * **Then** redirected to homepage (`/app`)
+* **Given** user is on the home page, when user clicks options button
+   * **Then** option with rename and remove pop up.
+   * **When** the user selects remove.
    * **Then** a modal pops up prompting user to remove list
-   * **When **the user clicks remove list
-   * **Then **list is removed and user is  redirected to homepage (`/app`)
-   * **When **user clicks cancel
-   * **Then **changes have occurred and the user is redirected to the homepage.
+   * **When** the user clicks remove list
+   * **Then** list is removed and user is  redirected to homepage (`/app`)
+   * **When** user clicks cancel
+   * **Then** changes have occurred and the user is redirected to the homepage.
 
-##Lists Summary
+## Lists Summary
 As a **logged in user viewing my task list**, I want to **have a simple view of the number of tasks left I have to complete versus the number of tasks left I need to complete**, so that **I can know how far into my task list I am and feel good about myself.**
 
 ###Questions
@@ -351,10 +351,10 @@ As a **logged in user viewing my task list**, I want to **have a simple view of 
    * When I complete, add, edit, or remove a task
    * The list summary automatically updates to factor in all changes
 
-##Search
+## Search
 As a **logged in user on any page**, I want to **have a search bar at the top of the page**, so that I can **easily look for tasks and have them appear on the page.**
 
-###Questions
+### Questions
 * What happens if a user clicks on the search bar?
    * There will be no auto-complete or special popups. Users will submit their queries when they’re done typing
 * What happens when a user submits a query?
@@ -364,7 +364,7 @@ As a **logged in user on any page**, I want to **have a search bar at the top of
 * What happens if I click on a task that has been queried?
    * The details of that task should appear as detailed in the Tasks section of the user stories. The url should look like this: /app/#search/query/taskId
 
-###Acceptance Criteria
+### Acceptance Criteria
 1. Given that I’m a logged in user
    * When I look at the top of any page
    * A search bar should be available for me to submit queries
