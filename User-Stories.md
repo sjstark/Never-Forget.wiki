@@ -337,18 +337,18 @@ As a **logged in user viewing my task list**, I want to **filter my tasks based 
 ## Lists Summary
 As a **logged in user viewing my task list**, I want to **have a simple view of the number of tasks left I have to complete versus the number of tasks left I need to complete**, so that **I can know how far into my task list I am and feel good about myself.**
 
-###Questions
+### Questions
 * What happens if a user clicks on their list? 
    * I It will show them their lists along with a sidebar with details about that list. 
 * What happens if the user adds, edits, deletes, or completes a task on that list?
    * The list summary div will update the information that it has to include the changes
 
-###Acceptance Criteria
-1. Given that I’m a logged in user
-   * When I navigate to any list page
+### Acceptance Criteria
+1. **Given** that I’m a logged in user
+   * **When** I navigate to any list page
    * A side div appears on the right hand side of the screen with the number of tasks incomplete, completed, and the sum of the time estimates for each task
-2. Given that I’m a logged in user
-   * When I complete, add, edit, or remove a task
+2. **Given** that I’m a logged in user
+   * **When** I complete, add, edit, or remove a task
    * The list summary automatically updates to factor in all changes
 
 ## Search
@@ -365,12 +365,12 @@ As a **logged in user on any page**, I want to **have a search bar at the top of
    * The details of that task should appear as detailed in the Tasks section of the user stories. The url should look like this: /app/#search/query/taskId
 
 ### Acceptance Criteria
-1. Given that I’m a logged in user
-   * When I look at the top of any page
+1. **Given** that I’m a logged in user
+   * **When** I look at the top of any page
    * A search bar should be available for me to submit queries
-2. Given that I’m a logged in user
-   * When I submit a query
+2. **Given** that I’m a logged in user
+   * **When** I submit a query
    * All relevant tasks will appear in the task list part of the page
-3. Given that I’m a logged in user
-   * When I submit a query that matches no tasks
+3. **Given** that I’m a logged in user
+   * **When** I submit a query that matches no tasks
    * Text appears where the tasks usually are saying that we were unable to find any matching tasks
