@@ -1,8 +1,8 @@
 Schema for PostgreSQL using Sequelize ORM
-<br>
-[Base dbdiagram.io Schema](https://dbdiagram.io/d/5f9754c53a78976d7b794266)
 
 ## `Session`
+
+Table used to track existing sessions to aid in user auth restoration.
 
 |**column name**|**data type**|**details**|
 |-|-|-|
@@ -13,6 +13,8 @@ Schema for PostgreSQL using Sequelize ORM
 |updatedAt|datetime|not null|
 
 ## `Users`
+
+Table used to track users and associated credentials
 
 |**column name**|**data type**|**details**|
 |-|-|-|
@@ -29,98 +31,52 @@ Schema for PostgreSQL using Sequelize ORM
 * unique index on `email`
 * Sequelize `hasMany` `Tasks` association
   * Through `Tasks.createdBy`
-* Sequelize `hasMany` `List` association\
-   * Through `Lists.userId`
+* Sequelize `hasMany` `List` association
 
 ## `Tasks`
 
+Table used for tracking all tasks on the website.
+
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`createdBy`|integer|not null, indexed, foreign key|
-|`title`|string|not null|
-|`isComplete`|boolean|not null, indexed, default false|
-|`listId`|integer|not null, indexed, default 1, foreign key|
+|`createdBy`|integer|not null, foreign key|
+|`title`|varchar(100)|not null|
+|`isComplete`|boolean|not null, default false|
+|`listId`|integer| default null, foreign key|
 |`dueDate`|datetime|default null|
-|`startDate`|datetime|default null|
-|`repeats`|integer|default null|
-|`estimate`|datetime|default null|
-|`assignedTo`|integer|default null, foreign key|
-|`locationId`|integer|default null, foreign key|
+|`estimate`|integer|default null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
-* index on `createdBy`
-* index on `isComplete`
-* index on `listId`
 * Sequelize `belongsTo` `Users` association
   * Through `Tasks.createBy`
-  * Through `Tasks.assignedTo`
-* Sequelize `hasMany` `Notes` association
-* Sequelize `hasMany` `Tags` association
-  * Through `TagsForTasks.taskId`
 * Sequelize `belongsTo` `Lists` association
-* Sequelize `belongsTo` `Locations` association
-
-## `Notes`
-
-|**column name**|**data type**|**details**|
-|-|-|-|
-|`id`|integer|not null, primary key|
-|`description`|string|not null|
-|`taskId`|integer|not null, foreign key|
-|`createdBy`|integer|not null, foreign key|
-|`createdAt`|datetime|not null|
-|`updatedAt`|datetime|not null|
-
-* Sequelize `belongsTo` `Tasks` association
-* Sequelize `belongsTo` `Users` association
-
-
-## `TagsForTasks`
-
-|**column name**|**data type**|**details**|
-|-|-|-|
-|`id`|integer|not null, primary key|
-|`taskId`|integer|not null, foreign key|
-|`tagId`|integer|not null, foreign key|
-|`createdAt`|datetime|not null|
-|`updatedAt`|datetime|not null|
-
-* Sequelize `belongsTo` `Tasks` association
-* Sequelize `belongsTo` `Tags` association
-
-## `Tags`
-
-|**column name**|**data type**|**details**|
-|-|-|-|
-|`id`|integer|not null, primary key|
-|`tagName`|string|not null|
-|`createdAt`|datetime|not null|
-|`updatedAt`|datetime|not null|
-
-* Sequelize `hasMany` `Tasks` association
-  * Through `TagsForTasks.tagId`
 
 ## `Lists`
 
-|**column name**|**data type**|**details**|
-|-|-|-|
-|`id`|integer|not null, primary key|
-|`title`|string|not null|
-|`createdAt`|datetime|not null|
-|`updatedAt`|datetime|not null|
-
-* Sequelize `hasMany` `Tasks` association
-
-## `Locations`
+Table used for tracking list titles and who the list belongs to.
 
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`name`|string|not null, unique|
-|`address`|string|not null|
+|`title`|varchar(50)|not null|
+|`userId`|integer|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
 * Sequelize `hasMany` `Tasks` association
+* Sequelize `belongsTo` `Users` association
+
+## `Utils`
+
+Table used for handling statistic tracking (i.e. total count of tasks created by the website that includes deleted tasks). Data is stored in a table so it persists even if server restarts.
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`name`|varchar(255)|not null|
+|`valueStr`|varchar(255)||
+|`valueInt`|integer||
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
