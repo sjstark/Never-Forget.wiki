@@ -2,14 +2,26 @@ Schema for PostgreSQL using Sequelize ORM
 <br>
 [Base dbdiagram.io Schema](https://dbdiagram.io/d/5f9754c53a78976d7b794266)
 
+## `Session`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`sid`|varchar(36)|not null, indexed, primary key|
+|`expires`|datetime||
+|`data`|text||
+|createdAt|datetime|not null|
+|updatedAt|datetime|not null|
+
 ## `Users`
 
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`username`|string|not null, indexed, unique|
-|`email`|string|not null, indexed, unique|
-|`hashedPassword`|string|not null|
+|`firstName`|varchar(50)|not null|
+|`lastName`|varchar(50)|not null|
+|`email`|varchar(255)|not null, indexed, unique|
+|`username`|varchar(50)|not null, indexed, unique|
+|`hashedPassword`|binary|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
@@ -17,8 +29,8 @@ Schema for PostgreSQL using Sequelize ORM
 * unique index on `email`
 * Sequelize `hasMany` `Tasks` association
   * Through `Tasks.createdBy`
-  * Through `Tasks.assignedTo`
-* Sequelize `hasMany` `Notes` association
+* Sequelize `hasMany` `List` association\
+   * Through `Lists.userId`
 
 ## `Tasks`
 
