@@ -18,5 +18,5 @@ Authentication required to access.
 Navigation bar, list of user's tasks, task creation, task editing, task deletion, list functionalities
 
 ### API Routes Used
-* [/tasks](#test)
-* [/lists](#test)
+* [/tasks](https://github.com/sjstark/Never-Forget/wiki/API-Documentation#Tasks)
+* [/lists](https://github.com/sjstark/Never-Forget/wiki/API-Documentation#Lists)
